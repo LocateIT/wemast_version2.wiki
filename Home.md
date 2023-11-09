@@ -1,4 +1,4 @@
-Welcome to the Wetland Monitoring and Assessment Service Documentation (WeMAST).
+Welcome to the Wetland Monitoring and Assessment Service (WeMAST) Training Manual.
 
 To access the system, please click [here](http://45.32.233.93/)
 
