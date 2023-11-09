@@ -2,4 +2,4 @@ Welcome to the Wetland Monitoring and Assessment Service Documentation (WeMAST).
 
 To access the system, please click [here](http://45.32.233.93/)
 
-![Wetland](https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/a89bb03391509d6df0c6aca5b75e006f7c589856/Images/Wetland%20Photo.PNG)
+![image](https://github.com/LocateIT/wemast_version2/assets/78821329/f24c0f69-6c6a-47a9-a90a-b305283b2ce6)
