@@ -1,0 +1,1 @@
+The wemast platform is developed using python based technology and geoserver.
